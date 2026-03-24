@@ -5,9 +5,15 @@ The primary goal of this dataset is to provide a representative sample for compu
 
 ## Imaging Specifications
 Subject: Chlorella vulgaris, strain IBCE C-19.
+
 Suspension Volume: 50 µL.
+
 Magnifications:
+
 20×: 43 images.
+
 40×: 317 images.
+
 Total Images: 360.
+
 Instrumentation: Nikon Eclipse TS100F microscope, Prior H138A automated stage, DeltaPix Infinity-X32 camera.
